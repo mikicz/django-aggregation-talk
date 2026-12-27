@@ -190,13 +190,13 @@ importers:
     dependencies:
       '@slidev/cli':
         specifier: ^51.8.0
-        version: 51.8.0(@babel/parser@7.27.3)(@nuxt/kit@3.17.4)(@types/markdown-it@14.1.2)(@types/node@22.15.24)(@vue/compiler-sfc@3.5.16)(markdown-it-async@2.2.0)(playwright-chromium@1.52.0)(postcss@8.5.4)
+        version: 51.8.0(@babel/parser@7.27.3)(@nuxt/kit@3.17.4)(@types/markdown-it@14.1.2)(@types/node@22.15.24)(@vue/compiler-sfc@3.5.16)(markdown-it-async@2.2.0)(playwright-chromium@1.66.1)(postcss@8.5.4)
       '@slidev/types':
         specifier: 51.8.0
         version: 51.8.0(@nuxt/kit@3.17.4)(@vue/compiler-sfc@3.5.16)(markdown-it-async@2.2.0)(postcss@8.5.4)(typescript@5.8.3)(vite@6.3.5(@types/node@22.15.24)(jiti@2.4.2)(yaml@2.8.0))
       playwright-chromium:
-        specifier: ^1.52.0
-        version: 1.52.0
+        specifier: ^1.66.1
+        version: 1.66.1
       slidev-theme-dracula:
         specifier: ^0.2.0
         version: 0.2.0
@@ -2263,14 +2263,14 @@ packages:
   plantuml-encoder@1.4.0:
     resolution: {integrity: sha512-sxMwpDw/ySY1WB2CE3+IdMuEcWibJ72DDOsXLkSmEaSzwEUaYBT6DWgOfBiHGCux4q433X6+OEFWjlVqp7gL6g==}
 
-  playwright-chromium@1.52.0:
-    resolution: {integrity: sha512-ZTpzBzRFFRglyqRnAqdK5mFaw1P41qe8V2zSR+fA0eKPgGEEaH7r91ejXKijs3WhReatRcatHQe3ndMBMN1PLA==}
-    engines: {node: '>=18'}
+  playwright-chromium@1.66.1:
+    resolution: {integrity: sha512-PEeU0lLZ7W/Ii6rPrQbi1z5ry0SCAEpoPMGDBoy8eIXnAAj3s+IO0coGFMG4KXw8JXl5jftBPrthC3tc26wRKA==}
+    engines: {node: '>=20'}
     hasBin: true
 
-  playwright-core@1.52.0:
-    resolution: {integrity: sha512-l2osTgLXSMeuLZOML9qYODUQoPPnUsKsb5/P6LJ2e6uPKXUdPK5WYhN4z03G+YNbWmGDY4YENauNu4ZKczreHg==}
-    engines: {node: '>=18'}
+  playwright-core@1.66.1:
+    resolution: {integrity: sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==}
+    engines: {node: '>=20'}
     hasBin: true
 
   points-on-curve@0.2.0:
@@ -3424,7 +3424,7 @@ snapshots:
 
   '@sindresorhus/is@5.6.0': {}
 
-  '@slidev/cli@51.8.0(@babel/parser@7.27.3)(@nuxt/kit@3.17.4)(@types/markdown-it@14.1.2)(@types/node@22.15.24)(@vue/compiler-sfc@3.5.16)(markdown-it-async@2.2.0)(playwright-chromium@1.52.0)(postcss@8.5.4)':
+  '@slidev/cli@51.8.0(@babel/parser@7.27.3)(@nuxt/kit@3.17.4)(@types/markdown-it@14.1.2)(@types/node@22.15.24)(@vue/compiler-sfc@3.5.16)(markdown-it-async@2.2.0)(playwright-chromium@1.66.1)(postcss@8.5.4)':
     dependencies:
       '@antfu/ni': 24.4.0
       '@antfu/utils': 9.2.0
@@ -3497,7 +3497,7 @@ snapshots:
       yaml: 2.8.0
       yargs: 17.7.2
     optionalDependencies:
-      playwright-chromium: 1.52.0
+      playwright-chromium: 1.66.1
     transitivePeerDependencies:
       - '@babel/parser'
       - '@nuxt/kit'
@@ -5420,11 +5420,11 @@ snapshots:
 
   plantuml-encoder@1.4.0: {}
 
-  playwright-chromium@1.52.0:
+  playwright-chromium@1.66.1:
     dependencies:
-      playwright-core: 1.52.0
+      playwright-core: 1.66.1
 
-  playwright-core@1.52.0: {}
+  playwright-core@1.66.1: {}
 
   points-on-curve@0.2.0: {}
 
